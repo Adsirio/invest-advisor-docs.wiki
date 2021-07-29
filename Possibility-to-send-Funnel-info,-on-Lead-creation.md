@@ -19,17 +19,17 @@ Now he can append additional info here:
     * `other`: `offer_id=67700007&funnelName=Great Start Up!`
     * Result:
         * `funnelName`: `Great Start Up!`
-        * `funnelUrl`: `https://investire-in-azioni.com/ntw-adv-01`    - was used our default value
+        * `funnelUrl`: `https://investire-in-azioni.com/ntw-adv-01`    - _was used our default value_
 3. Provider sent **only funnel URL**: 
     * `other`: `offer_id=67700007&funnelUrl=https://my.website.com/good-page`
     * Result:
-        * `funnelName`: `bitcoin_car`           - was used our default value
+        * `funnelName`: `bitcoin_car`           - _was used our default value_
         * `funnelUrl`: `https://my.website.com/good-page`    
 4. Provider **didn't sent** any funnel info: 
     * `other`: `offer_id=67700007`
     * Result:
-        * `funnelName`: `bitcoin_car`                                  - was used our default value
-        * `funnelUrl`: `https://investire-in-azioni.com/ntw-adv-01`    - was used our default value
+        * `funnelName`: `bitcoin_car`                                  - _was used our default value_
+        * `funnelUrl`: `https://investire-in-azioni.com/ntw-adv-01`    - _was used our default value_
 
 ---
 **Only next clients support this feature:**
