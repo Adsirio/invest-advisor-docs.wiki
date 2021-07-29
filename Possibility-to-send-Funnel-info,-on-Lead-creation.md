@@ -36,4 +36,4 @@ Now he can append additional info here:
 - [x] `Algo-Affiliates`
 - [x] `PERSEVA`
 
-This list can be extended.
+This list can be extended. Ask tech support.
