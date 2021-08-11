@@ -1,3 +1,7 @@
+**Not all `offer_id` support this feature. Ask tech support.**
+
+---
+
 ## Instructions:
 When provider send lead to us, among other params he send the `other` param. (e.g. it has next value `offer_id=67700007`).
 
@@ -30,6 +34,3 @@ Now he can append additional info here:
     * Result:
         * `funnelName`: `bitcoin_car`                                  - _was used our default value_
         * `funnelUrl`: `https://investire-in-azioni.com/ntw-adv-01`    - _was used our default value_
-
----
-**Not all `offer_id` support this feature. Ask tech support.**
