@@ -18,7 +18,7 @@ Don't forget pass unique click id when you will send lead to `Lead[click_id]` to
     "data"  : [
         {
             "clickId"        : "abc1231111",
-            "email"          : "example@gmail.com",
+            "email"          : "example1@gmail.com",
             "leadStatus"     : 5,
             "leadStatusTitle": "Wrong info",        
             "callStatus"     : 0,
@@ -26,7 +26,7 @@ Don't forget pass unique click id when you will send lead to `Lead[click_id]` to
         },
         {
             "clickId"        : "abc1232222",
-            "email"          : "example@gmail.com",
+            "email"          : "example2@gmail.com",
             "leadStatus"     : 13,
             "leadStatusTitle": "Unknown status",
             "callStatus"     : 0,
@@ -34,7 +34,7 @@ Don't forget pass unique click id when you will send lead to `Lead[click_id]` to
         },
         {
             "clickId"        : "abc1233333",
-            "email"          : "example@gmail.com",
+            "email"          : "example3@gmail.com",
             "leadStatus"     : 13,                             
             "leadStatusTitle": "Not mapped: CallAgainPersonal",
             "callStatus"     : 0,
