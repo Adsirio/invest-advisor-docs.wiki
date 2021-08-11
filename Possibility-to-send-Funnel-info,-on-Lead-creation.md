@@ -32,8 +32,4 @@ Now he can append additional info here:
         * `funnelUrl`: `https://investire-in-azioni.com/ntw-adv-01`    - _was used our default value_
 
 ---
-**Only next clients support this feature:**
-- [x] `Algo-Affiliates`
-- [x] `PERSEVA`
-
-This list can be extended. Ask tech support.
+**Not all `offer_id` support this feature. Ask tech support.**
