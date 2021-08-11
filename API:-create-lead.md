@@ -9,7 +9,7 @@
 * `Lead[ip]`            - string | required | valid for country code
 * `Lead[phoneNumber]`   - string | required | With country code (`ISO 143`) (e.g. `+4300000000000`)
 * `Lead[email]`         - string | required
-* `Lead[other]`         - string | required | offer or campaign id example `offer_id=123`. ([Advanced usage](https://github.com/egorrishe/invest-advisor-docs/wiki/Possibility-to-send-Funnel-info,-on-Lead-creation)
+* `Lead[other]`         - string | required | offer or campaign id example `offer_id=123`. ([Advanced usage](https://github.com/egorrishe/invest-advisor-docs/wiki/Possibility-to-send-Funnel-info,-on-Lead-creation))
 
 **RESPONSE FORMAT:** `JSON`
 
