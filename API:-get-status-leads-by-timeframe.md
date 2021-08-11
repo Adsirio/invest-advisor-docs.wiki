@@ -1,0 +1,92 @@
+**ENDPOINT:** `https://new.invest-advisor.us/api/status-lead-timeframe`
+
+**METHOD:** `GET`
+
+**PARAMS:**
+```
+'token' = YOUR_ACCESS_TOKEN
+'from'  = Unix timestamp - date from
+'to'    = Unix timestamp - date to
+```
+
+**RESPONSE EXAMPLE:**
+
+Don't forget pass unique click id when you will send lead to `Lead[click_id]` to get it here
+```json
+{
+    "status": "success",
+    "data"  : [
+        {
+            "clickId"        : "abc1231111",
+            "email"          : "example@gmail.com",
+            "leadStatus"     : 5,
+            "leadStatusTitle": "Wrong info",        
+            "callStatus"     : 0,
+            "paymentStatus"  : 0
+        },
+        {
+            "clickId"        : "abc1232222",
+            "email"          : "example@gmail.com",
+            "leadStatus"     : 13,
+            "leadStatusTitle": "Unknown status",
+            "callStatus"     : 0,
+            "paymentStatus"  : 0
+        },
+        {
+            "clickId"        : "abc1233333",
+            "email"          : "example@gmail.com",
+            "leadStatus"     : 13,                             
+            "leadStatusTitle": "Not mapped: CallAgainPersonal",
+            "callStatus"     : 0,
+            "paymentStatus"  : 0
+        }
+    ]
+}
+```
+
+**MAP OF `leadStatus`:**
+```php
+[
+    0  => 'New',
+    1  => 'Checked',
+    3  => 'Error',
+    4  => 'Test',
+    5  => 'Wrong info',
+    6  => 'Broker error',
+    7  => 'No answer',
+    8  => 'No potential',
+    9  => 'Call Back',
+    10 => 'No interested',
+    11 => 'Under age',
+    12 => 'FTD',
+    13 => 'Unknown status',
+    14 => 'Reassign',
+    15 => 'Language barrier',
+    16 => 'Decline',
+    17 => 'Interested lead',
+    18 => 'Potential lead',
+]
+```
+
+But this map contain only common statuses. Unfortunately, it's impossible to map all possible statuses.
+So, sometimes, if `leadStatus` = 13 then `leadStatusTitle` may be:
+* either string `Unknown status`
+* or string `Not mapped: <unexpected_status_title>`.
+    * Example: `Not mapped: CallAgainPersonal`
+    * Example: `Not mapped: Disqualified`
+
+**MAP of `callStatus`:**
+```php
+[
+    0 => 'Wait',
+    1 => 'Complete',
+]
+```
+
+**MAP of `paymentStatus`:**
+```php
+[
+    0 => 'Wait',
+    1 => 'Complete',
+]
+```
