@@ -4,7 +4,7 @@
 
 **PARAMS:**
 ```
-'token' = YOUR_ACCESS_TOKEN
+'token' = YOU_ACCESS_TOKEN
 'from'  = Unix timestamp - date from
 'to'    = Unix timestamp - date to
 ```
