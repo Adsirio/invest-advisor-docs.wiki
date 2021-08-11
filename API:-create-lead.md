@@ -1,0 +1,43 @@
+**ENDPOINT:** `https://new.invest-advisor.us/api/royal?token=YOUR_ACCESS_TOKEN`
+
+**METHOD:** `POST`
+
+**BODY PARAMS:**
+* `Lead[firstname]`     - string | required
+* `Lead[lastname]`      - string | required
+* `Lead[country]`       - string | required | `ISO 3166-1 alpha-2` (e.g. `US`, `DE`)
+* `Lead[ip]`            - string | required | valid for country code
+* `Lead[phoneNumber]`   - string | required | With country code (`ISO 143`) (e.g. `+4300000000000`)
+* `Lead[email]`         - string | required
+* `Lead[other]`         - string | required | offer or campaign id example `offer_id=123`
+
+**RESPONSE FORMAT:** `JSON`
+
+**RESPONSE ON SUCCESS:**
+```
+'status'  => 'success',
+'link'    => '<redirect_url_for_autoligin>',   // NOTE: mostly it exists. But sometimes it may be empty. Depends from `offer_id`
+```
+
+**RESPONSE ON FAIL:**
+* Example #1:
+    ```
+    'status'  => 'error',
+    'message' => 'Token not exist',
+    'errors'  => [
+        'token' => 'Token not exist'
+    ]
+    ```
+* Example #2:
+    ```
+    'status'  => 'error',
+    'message' => 'Data not loaded to model',
+    'errors'  => [
+        'firstname' => [
+            'Username is required.',
+        ],
+        'email' => [
+            'Email address is invalid.',
+        ]
+    ]
+    ```
