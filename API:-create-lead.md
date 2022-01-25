@@ -12,7 +12,7 @@
 * `Lead[phoneNumber]`   - string | required | With country code (`ISO 143`) (e.g. `+4300000000000`)
 * `Lead[email]`         - string | required
 * `Lead[other]`         - string | required | offer or campaign id example `offer_id=123`. ([Advanced usage](https://github.com/egorrishe/invest-advisor-docs/wiki/Possibility-to-send-Funnel-info,-on-Lead-creation))
-* `Lead[ua]` - string | optional | The "User-Agent" header from the user's request
+* `Lead[ua]` - string | optional | The `User-Agent` header from the user's request
 * `Lead[oi]` - string | optional | Details about the offer seen by the user. Example: the offer name, minimum first deposit amount, etc.
 * `Lead[c]`  - string | optional | Any comment that might help the broker. Example: Married, sex, etc.
 
