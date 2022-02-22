@@ -15,6 +15,7 @@
 * `Lead[ua]` - string | optional | The `User-Agent` header from the user's request
 * `Lead[oi]` - string | optional | Offer Info. Description of the funnel and user flow. Example: The client has registered by this link after he saw a Banner/Ad on some site/Pop up/Blog, which promoted a make money concept. Or the offer name, minimum first deposit amount, etc.
 * `Lead[c]`  - string | optional | Any comment that might help the broker. Example: Married, sex, etc.
+* `Lead[click_id]` - string | optional
 
 **RESPONSE FORMAT:** `JSON`
 
