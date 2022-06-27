@@ -1,4 +1,4 @@
-# v1.1.1
+# v1.1.2
 
 **ENDPOINT:** `https://new.invest-advisor.us/api/royal?token=YOUR_ACCESS_TOKEN`
 
@@ -16,7 +16,11 @@
 * `Lead[oi]` - string | optional | Offer Info. Description of the funnel and user flow. Example: The client has registered by this link after he saw a Banner/Ad on some site/Pop up/Blog, which promoted a make money concept. Or the offer name, minimum first deposit amount, etc.
 * `Lead[c]`  - string | optional | Any comment that might help the broker. Example: Married, sex, etc.
 * `Lead[so]` - string | optional | Funnel ID
+* `Lead[funnel_url]` - string | optional
+* `Lead[funnel_name]` - string | optional
 * `Lead[click_id]` - string | optional
+* `Lead[query_keyword]` - string | optional | The user's search query in Google
+* `Lead[questionnaire]` - string | optional | Questionnaire string of answers
 
 **RESPONSE FORMAT:** `JSON`
 
