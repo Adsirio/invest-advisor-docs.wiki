@@ -1,3 +1,7 @@
+# DEPRECATED
+
+---
+
 ## Instructions:
 When provider send lead to us, among other params he send the `other` param. (e.g. it has next value `offer_id=67700007`).
 
