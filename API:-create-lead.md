@@ -1,6 +1,6 @@
-# v1.2
+# v2.0
 
-**ENDPOINT:** `https://new.invest-advisor.us/api/royal?token=YOUR_ACCESS_TOKEN`
+**ENDPOINT:** `https://new.invest-advisor.us/api/royal?token=YOUR_ACCESS_TOKEN&name=YOUR_ACCESS_NAME`
 
 **METHOD:** `POST`
 
