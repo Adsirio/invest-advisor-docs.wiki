@@ -45,27 +45,27 @@ Don't forget pass unique click id when you will send lead to `Lead[click_id]` to
 ```
 
 **MAP OF `leadStatus`:**
-```php
-[
-    0  => 'New',
-    1  => 'Checked',
-    3  => 'Error',
-    4  => 'Test',
-    5  => 'Wrong info',
-    6  => 'Broker error',
-    7  => 'No answer',
-    8  => 'No potential',
-    9  => 'Call Back',
-    10 => 'No interested',
-    11 => 'Under age',
-    12 => 'FTD',
-    13 => 'Unknown status',
-    14 => 'Reassign',
-    15 => 'Language barrier',
-    16 => 'Decline',
-    17 => 'Interested lead',
-    18 => 'Potential lead',
-]
+```json
+{
+  "0": "New",
+  "1": "Checked",
+  "3": "Error",
+  "4": "Test",
+  "5": "Wrong info",
+  "6": "Broker error",
+  "7": "No answer",
+  "8": "No potential",
+  "9": "Call Back",
+  "10": "No interested",
+  "11": "Under age",
+  "12": "FTD",
+  "13": "Unknown status",
+  "14": "Reassign",
+  "15": "Language barrier",
+  "16": "Decline",
+  "17": "Interested lead",
+  "18": "Potential lead"
+}
 ```
 
 But this map contain only common statuses. Unfortunately, it's impossible to map all possible statuses.
@@ -76,17 +76,17 @@ So, sometimes, if `leadStatus` = 13 then `leadStatusTitle` may be:
     * Example: `Not mapped: Disqualified`
 
 **MAP of `callStatus`:**
-```php
-[
-    0 => 'Wait',
-    1 => 'Complete',
-]
+```json
+{
+  "0": "Wait",
+  "1": "Complete"
+}
 ```
 
 **MAP of `paymentStatus`:**
-```php
-[
-    0 => 'Wait',
-    1 => 'Complete',
-]
+```json
+{
+  "0": "Wait",
+  "1": "Complete"
+}
 ```
