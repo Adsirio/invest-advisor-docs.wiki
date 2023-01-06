@@ -29,29 +29,35 @@
 
 **RESPONSE ON SUCCESS:**
 ```
-'status'  => 'success',
-'link'    => '<redirect_url_for_autoligin>',   // NOTE: mostly it exists. But sometimes it may be empty. Depends from `offer_id`
+{
+  "status": "success",
+  "link":   "<redirect_url_for_autoligin>",   // NOTE: mostly it exists. But sometimes it may be empty. Depends from `offer_id`
+}
 ```
 
 **RESPONSE ON FAIL:**
 * Example #1:
     ```
-    'status'  => 'error',
-    'message' => 'Token not exist',
-    'errors'  => [
-        'token' => 'Token not exist'
-    ]
+    {
+      "status": "error",
+      "message": "Token not exist",
+      "errors": {
+        "token": "Token not exist"
+      }
+    }
     ```
 * Example #2:
     ```
-    'status'  => 'error',
-    'message' => 'Data not loaded to model',
-    'errors'  => [
-        'firstname' => [
-            'Username is required.',
+    {
+      "status": "error",
+      "message": "Data not loaded to model",
+      "errors": {
+        "firstname": [
+          "Username is required."
         ],
-        'email' => [
-            'Email address is invalid.',
+        "email": [
+          "Email address is invalid."
         ]
-    ]
+      }
+    }
     ```
