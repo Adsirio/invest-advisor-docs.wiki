@@ -31,7 +31,7 @@
 ```json
 {
   "status": "success",
-  "link":   "<redirect_url_for_autoligin>",   // NOTE: mostly it exists. But sometimes it may be empty. Depends from `offer_id`
+  "link":   "<redirect_url_for_autoligin>",
 }
 ```
 
