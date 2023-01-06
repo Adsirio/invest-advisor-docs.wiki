@@ -69,7 +69,7 @@ Don't forget pass unique click id when you will send lead to `Lead[click_id]` to
 ```
 
 But this map contain only common statuses. Unfortunately, it's impossible to map all possible statuses.
-So, sometimes, if `leadStatus` = 13 then `leadStatusTitle` may be:
+So, sometimes, if `leadStatus` = `13` then `leadStatusTitle` may be:
 * either string `Unknown status`
 * or string `Not mapped: <unexpected_status_title>`.
     * Example: `Not mapped: CallAgainPersonal`
