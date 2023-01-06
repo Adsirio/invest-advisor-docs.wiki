@@ -28,7 +28,7 @@
 **RESPONSE FORMAT:** `JSON`
 
 **RESPONSE ON SUCCESS:**
-```
+```json
 {
   "status": "success",
   "link":   "<redirect_url_for_autoligin>",   // NOTE: mostly it exists. But sometimes it may be empty. Depends from `offer_id`
@@ -37,7 +37,7 @@
 
 **RESPONSE ON FAIL:**
 * Example #1:
-    ```
+    ```json
     {
       "status": "error",
       "message": "Token not exist",
@@ -47,7 +47,7 @@
     }
     ```
 * Example #2:
-    ```
+    ```json
     {
       "status": "error",
       "message": "Data not loaded to model",
