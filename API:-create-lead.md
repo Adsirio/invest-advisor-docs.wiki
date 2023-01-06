@@ -25,7 +25,7 @@
 | `Lead[query_keyword]` | string | optional | The user's search query in Google
 | `Lead[questionnaire]` | string | optional | Questionnaire string of answers
 
-**RESPONSE FORMAT:** `JSON`
+**RESPONSE FORMAT:** `Content-Type: application/json; charset=UTF-8`
 
 **RESPONSE ON SUCCESS:**
 ```json
