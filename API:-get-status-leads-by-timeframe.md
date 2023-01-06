@@ -11,6 +11,7 @@
 'from'  = Unix timestamp - date from
 'to'    = Unix timestamp - date to
 ```
+**RESPONSE FORMAT:** `Content-Type: application/json; charset=UTF-8`
 
 **RESPONSE EXAMPLE:**
 
