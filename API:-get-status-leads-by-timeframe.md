@@ -1,4 +1,4 @@
-# v2.0
+# v1.2.1
 
 **ENDPOINT:** `https://new.invest-advisor.us/api/status-lead-timeframe`
 
@@ -7,7 +7,6 @@
 **PARAMS:**
 ```
 'token' = YOUR_ACCESS_TOKEN
-'name'  = YOUR_ACCESS_NAME
 'from'  = Unix timestamp - date from
 'to'    = Unix timestamp - date to
 ```
