@@ -14,7 +14,7 @@
 
 **RESPONSE EXAMPLE:**
 
-Don't forget pass unique click id when you will send lead to `Lead[click_id]` to get it here
+Don't forget to pass the unique click id when you will send lead to `Lead[click_id]` to get it here
 ```json
 {
     "status": "success",
