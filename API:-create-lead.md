@@ -1,4 +1,4 @@
-# v1.2.1
+# v1.2.2
 
 **ENDPOINT:** `https://new.invest-advisor.us/api/royal?token=YOUR_ACCESS_TOKEN`
 
@@ -13,7 +13,7 @@
 | `Lead[ip]`            | string | **required** | valid for country code
 | `Lead[phoneNumber]`   | string | **required** | With country code (`ISO 143`) (e.g. `+4300000000000`)
 | `Lead[email]`         | string | **required** |
-| `Lead[other]`         | string | **required** | offer or campaign id example `offer_id=123`. You will be provided with proper `offer_id` by our manager.
+| `Lead[offer_rule_offer_id]` | integer | **required** | You will be provided with proper `offer_id` by our manager. Use it here
 | `Lead[funnel_url]` | string | **required** |
 | `Lead[funnel_name]` | string | **required** |
 |    | 
@@ -24,6 +24,7 @@
 | `Lead[click_id]` | string | optional |
 | `Lead[query_keyword]` | string | optional | The user's search query in Google
 | `Lead[questionnaire]` | string | optional | Questionnaire string of answers
+| `Lead[other]`         | string | *deprecated* | offer or campaign id example `offer_id=123`. You will be provided with proper `offer_id` by our manager.
 
 **RESPONSE FORMAT:** `Content-Type: application/json; charset=UTF-8`
 
