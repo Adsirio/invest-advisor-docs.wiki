@@ -1,3 +1,9 @@
+## Registration
+1. https://new.invest-advisor.us/site/signup
+2. We will contact you soon! Please wait till our Admin will approve your account.
+    - You will receive email with URL to login.
+
+## Assign phones
 1. Page [Users](https://manager.invest-advisor.us/user)
 2. Click Update button (pencil)
     - Here is example of valid import of Phones - [image](https://user-images.githubusercontent.com/4169621/225461537-4e3b01ea-49d9-4dfc-991b-a3860254802d.png)
