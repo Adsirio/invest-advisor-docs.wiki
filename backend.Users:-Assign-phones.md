@@ -1,7 +1,7 @@
 ## Registration
 1. https://new.invest-advisor.us/site/signup
 2. We will contact you soon! Please wait till our Admin will approve your account.
-    - You will receive email with URL to login.
+3. [Login](https://manager.invest-advisor.us/site/login)
 
 ## Assign phones
 1. Page [Users](https://manager.invest-advisor.us/user)
