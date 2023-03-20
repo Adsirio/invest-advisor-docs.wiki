@@ -30,7 +30,7 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
         {
             "clickId"        : "abc1232222",
             "email"          : "example2@gmail.com",
-            "leadStatus"     : 13,
+            "leadStatus"     : 13,                     //  Note: when "leadStatus"=13, "leadStatusTitle" may be different
             "leadStatusTitle": "Unknown status",
             "callStatus"     : 0,
             "paymentStatus"  : 0
@@ -38,7 +38,7 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
         {
             "clickId"        : "abc1233333",
             "email"          : "example3@gmail.com",
-            "leadStatus"     : 13,                             
+            "leadStatus"     : 13,                     //  Note: when "leadStatus"=13, "leadStatusTitle" may be different        
             "leadStatusTitle": "CallAgainPersonal",
             "callStatus"     : 0,
             "paymentStatus"  : 0
