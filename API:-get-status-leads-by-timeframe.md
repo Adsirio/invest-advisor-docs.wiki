@@ -1,4 +1,4 @@
-# v1.2.1
+# v1.3
 
 **ENDPOINT:** `https://new.invest-advisor.us/api/status-lead-timeframe`
 
@@ -39,7 +39,7 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
             "clickId"        : "abc1233333",
             "email"          : "example3@gmail.com",
             "leadStatus"     : 13,                             
-            "leadStatusTitle": "Not mapped: CallAgainPersonal",
+            "leadStatusTitle": "CallAgainPersonal",
             "callStatus"     : 0,
             "paymentStatus"  : 0
         }
@@ -47,7 +47,7 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
 }
 ```
 
-**MAP OF `leadStatus`:**
+**MAP OF COMMON `leadStatus`:**
 ```json
 {
   "0": "New",
@@ -74,9 +74,13 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
 But this map contain only common statuses. Unfortunately, it's impossible to map all possible statuses.
 So, sometimes, if `leadStatus` = `13` then `leadStatusTitle` may be:
 * either string `Unknown status`
-* or string `Not mapped: <unexpected_status_title>`.
-    * Example: `Not mapped: CallAgainPersonal`
-    * Example: `Not mapped: Disqualified`
+* or String `<unexpected_status_title>`.
+    * Example: `CallAgainPersonal`
+    * Example: `Disqualified`
+* or if API `v1.2.1` or lower (deprecated):
+    * string `Not mapped: <unexpected_status_title>`.
+        * Example: `Not mapped: CallAgainPersonal`
+        * Example: `Not mapped: Disqualified`
 
 **MAP of `callStatus`:**
 ```json
