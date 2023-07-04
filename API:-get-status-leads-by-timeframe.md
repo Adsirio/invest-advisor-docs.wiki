@@ -105,8 +105,8 @@ So, sometimes, if `leadStatus` = `13` then `leadStatusTitle` may be:
         {
             "clickId"        : "abc1232222",
             "email"          : "example2@gmail.com",
-            "leadStatus"     : 13,                     //  Note: when "leadStatus"=13, "leadStatusTitle" may be different
-            "leadStatusTitle": "Unknown status",       // here it is "Unknown status"
+            "leadStatus"     : 13,                     // Note: when "leadStatus"="13", "leadStatusTitle" may be different
+            "leadStatusTitle": "Unknown status",       // in this case - it is "Unknown status"
             "callStatus"     : 0,
             "paymentStatus"  : 0
         },
@@ -114,7 +114,7 @@ So, sometimes, if `leadStatus` = `13` then `leadStatusTitle` may be:
             "clickId"        : "abc1233333",
             "email"          : "example3@gmail.com",
             "leadStatus"     : 13,                         
-            "leadStatusTitle": "CallAgainPersonal",    // and here it is "CallAgainPersonal", while "leadStatus" still 13
+            "leadStatusTitle": "CallAgainPersonal",    // but in this case - it is "CallAgainPersonal", while "leadStatus" still "13"
             "callStatus"     : 0,
             "paymentStatus"  : 0
         }
