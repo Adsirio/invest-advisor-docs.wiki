@@ -86,7 +86,7 @@ _DEPRECATED:_
 }
 ```
 
-But this map contain only common statuses. Unfortunately, it's impossible to map all possible statuses.
+But this map contain only **common** (19) statuses. Unfortunately, it's impossible to map **all** (near 100) possible statuses.
 So, sometimes, if `leadStatus` = `13` then `leadStatusTitle` may be:
 * either string `Unknown status`
 * or String `<unexpected_status_title>`.
