@@ -23,10 +23,10 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
             "id"             : 123400,       // ID generated to lead by our system
             "clickId"        : "abc1230000", // ID provided by you on registration
             "email"          : "example0@gmail.com",
-            "leadStatus"     : 12,     // DEPRECATED
+            "leadStatus"     : 12,           // DEPRECATED
             "leadStatusTitle": "FTD",        
             "callStatus"     : 1,
-            "paymentStatus"  : 1       //  if ("paymentStatus" == 1) then it has deposit
+            "paymentStatus"  : 1             //  if ("paymentStatus" == 1) then it has deposit
         },
         {
             "id"             : 123401,
