@@ -20,6 +20,14 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
     "status": "success",
     "data"  : [
         {
+            "clickId"        : "abc1230000",
+            "email"          : "example0@gmail.com",
+            "leadStatus"     : 12,                  //  if ("paymentStatus" == 1 OR "leadStatus"==12) then FTD
+            "leadStatusTitle": "FTD",        
+            "callStatus"     : 1,
+            "paymentStatus"  : 1
+        },
+        {
             "clickId"        : "abc1231111",
             "email"          : "example1@gmail.com",
             "leadStatus"     : 5,
