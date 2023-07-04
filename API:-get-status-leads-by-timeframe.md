@@ -20,7 +20,8 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
     "status": "success",
     "data"  : [
         {
-            "clickId"        : "abc1230000",
+            "id"             : 123400,       // ID assigned to lead by our system
+            "clickId"        : "abc1230000", // ID of lead, provided by you on registration
             "email"          : "example0@gmail.com",
             "leadStatus"     : 12,     // DEPRECATED
             "leadStatusTitle": "FTD",        
@@ -28,6 +29,7 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
             "paymentStatus"  : 1       //  if ("paymentStatus" == 1) then it has deposit
         },
         {
+            "id"             : 123401,
             "clickId"        : "abc1231111",
             "email"          : "example1@gmail.com",
             "leadStatus"     : 5,
@@ -103,6 +105,7 @@ So, sometimes, if `leadStatus` = `13` then `leadStatusTitle` may be:
     "status": "success",
     "data"  : [
         {
+            "id"             : 123402,
             "clickId"        : "abc1232222",
             "email"          : "example2@gmail.com",
             "leadStatus"     : 13,                     // Note: when "leadStatus"="13", "leadStatusTitle" may be different
@@ -111,6 +114,7 @@ So, sometimes, if `leadStatus` = `13` then `leadStatusTitle` may be:
             "paymentStatus"  : 0
         },
         {
+            "id"             : 123403,
             "clickId"        : "abc1233333",
             "email"          : "example3@gmail.com",
             "leadStatus"     : 13,                         
