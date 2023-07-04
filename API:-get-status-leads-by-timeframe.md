@@ -55,7 +55,23 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
 }
 ```
 
-**MAP OF COMMON `leadStatus`:**
+**MAP of `callStatus`:**
+```json
+{
+  "0": "Wait",
+  "1": "Complete"
+}
+```
+
+**MAP of `paymentStatus`:**
+```json
+{
+  "0": "Wait",
+  "1": "Complete"
+}
+```
+
+**MAP OF COMMON `leadStatus`:**  _DEPRECATED_
 ```json
 {
   "0": "New",
@@ -90,18 +106,3 @@ So, sometimes, if `leadStatus` = `13` then `leadStatusTitle` may be:
         * Example: `Not mapped: CallAgainPersonal`
         * Example: `Not mapped: Disqualified`
 
-**MAP of `callStatus`:**
-```json
-{
-  "0": "Wait",
-  "1": "Complete"
-}
-```
-
-**MAP of `paymentStatus`:**
-```json
-{
-  "0": "Wait",
-  "1": "Complete"
-}
-```
