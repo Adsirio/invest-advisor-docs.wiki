@@ -57,7 +57,9 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
 
 ----
 
-_DEPRECATED_
+_DEPRECATED:_
+
+---
 
 **MAP OF COMMON `leadStatus`:**  
 ```json
