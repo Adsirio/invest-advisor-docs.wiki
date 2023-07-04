@@ -22,7 +22,7 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
         {
             "clickId"        : "abc1230000",
             "email"          : "example0@gmail.com",
-            "leadStatus"     : 12,                  
+            "leadStatus"     : 12,     // DEPRECATED
             "leadStatusTitle": "FTD",        
             "callStatus"     : 1,
             "paymentStatus"  : 1       //  if ("paymentStatus" == 1) then it has deposit
@@ -32,22 +32,6 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
             "email"          : "example1@gmail.com",
             "leadStatus"     : 5,
             "leadStatusTitle": "Wrong info",        
-            "callStatus"     : 0,
-            "paymentStatus"  : 0
-        },
-        {
-            "clickId"        : "abc1232222",
-            "email"          : "example2@gmail.com",
-            "leadStatus"     : 13,                     //  Note: when "leadStatus"=13, "leadStatusTitle" may be different
-            "leadStatusTitle": "Unknown status",
-            "callStatus"     : 0,
-            "paymentStatus"  : 0
-        },
-        {
-            "clickId"        : "abc1233333",
-            "email"          : "example3@gmail.com",
-            "leadStatus"     : 13,                     //  Note: when "leadStatus"=13, "leadStatusTitle" may be different        
-            "leadStatusTitle": "CallAgainPersonal",
             "callStatus"     : 0,
             "paymentStatus"  : 0
         }
@@ -71,7 +55,11 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
 }
 ```
 
-**MAP OF COMMON `leadStatus`:**  _DEPRECATED_
+----
+
+_DEPRECATED_
+
+**MAP OF COMMON `leadStatus`:**  
 ```json
 {
   "0": "New",
@@ -106,3 +94,28 @@ So, sometimes, if `leadStatus` = `13` then `leadStatusTitle` may be:
         * Example: `Not mapped: CallAgainPersonal`
         * Example: `Not mapped: Disqualified`
 
+**Example of cases when `leadStatus` = `13`:**
+
+```json
+{
+    "status": "success",
+    "data"  : [
+        {
+            "clickId"        : "abc1232222",
+            "email"          : "example2@gmail.com",
+            "leadStatus"     : 13,                     //  Note: when "leadStatus"=13, "leadStatusTitle" may be different
+            "leadStatusTitle": "Unknown status",       // here it is "Unknown status"
+            "callStatus"     : 0,
+            "paymentStatus"  : 0
+        },
+        {
+            "clickId"        : "abc1233333",
+            "email"          : "example3@gmail.com",
+            "leadStatus"     : 13,                         
+            "leadStatusTitle": "CallAgainPersonal",    // and here it is "CallAgainPersonal", while "leadStatus" still 13
+            "callStatus"     : 0,
+            "paymentStatus"  : 0
+        }
+    ]
+}
+```
