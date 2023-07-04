@@ -22,10 +22,10 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
         {
             "clickId"        : "abc1230000",
             "email"          : "example0@gmail.com",
-            "leadStatus"     : 12,                  //  if ("paymentStatus" == 1 OR "leadStatus"==12) then FTD
+            "leadStatus"     : 12,                  
             "leadStatusTitle": "FTD",        
             "callStatus"     : 1,
-            "paymentStatus"  : 1
+            "paymentStatus"  : 1       //  if ("paymentStatus" == 1) then { it has deposit }
         },
         {
             "clickId"        : "abc1231111",
