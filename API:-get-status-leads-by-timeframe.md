@@ -26,7 +26,7 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
             "leadStatus"     : 12,           // DEPRECATED
             "leadStatusTitle": "FTD",        
             "callStatus"     : 1,
-            "paymentStatus"  : 1             //  if ("paymentStatus" == 1) then it has deposit
+            "paymentStatus"  : 1             // if ("paymentStatus" == 1) then it has deposit
         },
         {
             "id"             : 123401,
