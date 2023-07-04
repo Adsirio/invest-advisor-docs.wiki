@@ -20,7 +20,7 @@ Don't forget to pass the unique click id when you will send lead to `Lead[click_
     "status": "success",
     "data"  : [
         {
-            "id"             : 123400,       // ID assigned to lead by our system
+            "id"             : 123400,       // ID generated to lead by our system
             "clickId"        : "abc1230000", // ID provided by you on registration
             "email"          : "example0@gmail.com",
             "leadStatus"     : 12,     // DEPRECATED
