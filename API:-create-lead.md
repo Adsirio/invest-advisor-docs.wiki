@@ -31,9 +31,11 @@
 **RESPONSE ON SUCCESS:**
 ```json
 {
-  "status": "success",
-  "link":   "<redirect_url_for_autoligin>",
-  "id":     123400,
+  "status":  "success",
+  "message": "Success request",
+  "errors":  [],
+  "link":    "<redirect_url_for_autoligin>",
+  "id":      123400,
 }
 ```
 
