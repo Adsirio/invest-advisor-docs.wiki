@@ -35,4 +35,4 @@ That's all. It's not necessary to set total limit `45` for whole `OneClick` at p
 ---
 ## 2. "`Destination` counter":
 
-*Really I can't imagine good example... I don't know for what you need this behavior :) So pls write your use case :)*
+*Really I can't imagine good example... I don't know for what you need this behavior :) So pls write your use case, to ensure that `Offer Rules` you will create - will work as you expect.*
