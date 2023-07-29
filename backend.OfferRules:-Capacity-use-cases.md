@@ -1,4 +1,4 @@
-### Use case for `Max Daily Capacity` at [Destination API](https://manager.invest-advisor.us/client):
+## `Max Daily Capacity` at [Destination API](https://manager.invest-advisor.us/client):
 E.g. you have several `Offer Rules` containing `Uniclicks`.
 And you decided to increase/decrease contract to `100` leads/day with `Uniclicks`.
 
@@ -10,12 +10,14 @@ Solution:
 ---
 ---
 
+# Counter Types
+
 There are exist 2 ways to **count** Leads for `Max Daily Capacity` ([image](https://github.com/Adsirio/invest-advisor-docs/assets/4169621/56999ef3-4710-4627-9e95-b54c0d1b4493)):
 1. "`Offer Rule` counter";
 2. "`Destination` counter".
 
 ---
-### Use case for "`Offer Rule` counter":
+## 1. "`Offer Rule` counter":
 
 For example today destination `OneClick` want:
 * ES `15`;
@@ -31,6 +33,6 @@ Solution:
 That's all. It's not necessary to set total limit `45` for whole `OneClick` at page [Destination API](https://manager.invest-advisor.us/client).
 
 ---
-### Use case for "`Destination` counter":
+## 2. "`Destination` counter":
 
 *Really I can't imagine good example... I don't know for what you need this behavior :) So pls write your use case :)*
