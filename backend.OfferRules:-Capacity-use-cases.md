@@ -3,10 +3,10 @@ E.g. you have several `Offer Rules` containing `Destination_1`.
 
 And you decided to increase/decrease contract to `100` leads/day with `Destination_1`.
 
-**Solution:**
-* EITHER go to each `Offer Rule` and set `Max Daily Capacity`=`100`.
+**Solutions:**
+1. EITHER go to each `Offer Rule` and set `Max Daily Capacity`=`100`.
     * what is not handy if many `Offer Rules`
-* OR at [Destination API](https://manager.invest-advisor.us/client) set `Max Daily Capacity`=`100` once
+2. OR at [Destination API](https://manager.invest-advisor.us/client) set `Max Daily Capacity`=`100` once
 
 ---
 ---
@@ -25,11 +25,11 @@ For example today destination `Destination_2` want:
 * DE `15`;
 * CH `15`.
 
-Solution:
+**Solution:**
 1. Create 3 `Offer Rules` with next config ([image](https://github.com/Adsirio/invest-advisor-docs/assets/4169621/d8e17f0d-ff88-497c-bb0e-0df325590bfa)):
-    * assign at least 1 destination `Destination_2`;
-    * set `Max Daily Capacity` = `15` for `Destination_2`;
-    * Choose "`Offer Rule` counter".
+    1. assign at least 1 destination `Destination_2`;
+    2. set `Max Daily Capacity` = `15` for `Destination_2`;
+    3. Choose "`Offer Rule` counter".
 
 That's all. It's not necessary to set total limit `45` for whole `Destination_2` at page [Destination API](https://manager.invest-advisor.us/client).
 
