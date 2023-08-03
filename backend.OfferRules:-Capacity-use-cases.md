@@ -26,7 +26,7 @@ For example today destination `Destination_2` want:
 * CH `15`.
 
 **Solution:**
-1. Create 3 `Offer Rules` with next config ([image](https://github.com/Adsirio/invest-advisor-docs/assets/4169621/d8e17f0d-ff88-497c-bb0e-0df325590bfa)):
+1. Create 3 `Offer Rules` with next config ([image](https://github.com/Adsirio/invest-advisor-docs/assets/4169621/98891ec3-bd91-431c-af96-d6fc809692a6)):
     1. assign at least 1 destination `Destination_2`;
     2. set `Max Daily Capacity` = `15` for `Destination_2`;
     3. Choose "`Offer Rule` counter".
