@@ -5,7 +5,7 @@ And you decided to decrease contract to `10` leads/day with `Destination_1`.
 
 **Solutions:**
 1. EITHER go to each `Offer Rule` and set `Max Daily Capacity`=`10`.
-    * what is not handy if many `Offer Rules`
+    * _what is not handy if many `Offer Rules`_
 2. OR at [Destination API](https://manager.invest-advisor.us/client) set `Max Daily Capacity`=`10` once
 
 ---
