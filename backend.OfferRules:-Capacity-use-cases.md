@@ -1,12 +1,12 @@
 ## `Max Daily Capacity` at [Destination API](https://manager.invest-advisor.us/client):
 E.g. you have several `Offer Rules` containing `Destination_1`.
 
-And you decided to increase/decrease contract to `100` leads/day with `Destination_1`.
+And you decided to decrease contract to `10` leads/day with `Destination_1`.
 
 **Solutions:**
-1. EITHER go to each `Offer Rule` and set `Max Daily Capacity`=`100`.
+1. EITHER go to each `Offer Rule` and set `Max Daily Capacity`=`10`.
     * what is not handy if many `Offer Rules`
-2. OR at [Destination API](https://manager.invest-advisor.us/client) set `Max Daily Capacity`=`100` once
+2. OR at [Destination API](https://manager.invest-advisor.us/client) set `Max Daily Capacity`=`10` once
 
 ---
 ---
