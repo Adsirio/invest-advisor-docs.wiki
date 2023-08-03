@@ -13,7 +13,7 @@ And you decided to increase/decrease contract to `100` leads/day with `Destinati
 
 # Counter Types
 
-There are exist 2 ways to **count** Leads for `Max Daily Capacity` ([image](https://github.com/Adsirio/invest-advisor-docs/assets/4169621/56999ef3-4710-4627-9e95-b54c0d1b4493)):
+There are exist 2 ways how to **count** Leads for `Max Daily Capacity` ([image](https://github.com/Adsirio/invest-advisor-docs/assets/4169621/56999ef3-4710-4627-9e95-b54c0d1b4493)):
 1. "`Offer Rule` counter";
 2. "`Destination` counter".
 
