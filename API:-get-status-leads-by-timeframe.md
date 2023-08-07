@@ -24,7 +24,7 @@
             "email"          : "example0@gmail.com",
             "leadStatus"     : 12,           // DEPRECATED
             "leadStatusTitle": "FTD",        
-            "callStatus"     : 1,
+            "callStatus"     : 1,            // DEPRECATED
             "paymentStatus"  : 1             // if ("paymentStatus" == 1) then it has deposit
         },
         {
@@ -37,14 +37,6 @@
             "paymentStatus"  : 0
         }
     ]
-}
-```
-
-**MAP of `callStatus`:**
-```json
-{
-  "0": "Wait",
-  "1": "Complete"
 }
 ```
 
@@ -61,6 +53,14 @@
 _DEPRECATED:_
 
 ---
+
+**MAP of `callStatus`:**
+```json
+{
+  "0": "Wait",
+  "1": "Complete"
+}
+```
 
 **MAP OF COMMON `leadStatus`:**  
 ```json
