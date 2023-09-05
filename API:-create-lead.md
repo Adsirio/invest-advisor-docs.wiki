@@ -26,7 +26,7 @@
 | `Lead[questionnaire]` | string | optional | Questionnaire string of answers
 | `Lead[other]`         | string | *deprecated* | offer or campaign id example `offer_id=123`. You will be provided with proper `offer_id` by our manager.
 
-**Example:**
+**REQUEST Example:**
 ```json
 {
     "Lead": {
