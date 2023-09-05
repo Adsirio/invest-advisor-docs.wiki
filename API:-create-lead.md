@@ -29,16 +29,16 @@
 **Example:**
 ```json
 {
-    'Lead': {
-        'firstname': "test",
-        'lastname': "test",
-        'phoneNumber': "442070000000",
-        'email': "test.20230905.11251@gmail.com",
-        'country': "GB",
-        'ip': "195.206.183.1",
-        'offer_rule_offer_id': "123456",
-        'funnel_url': "test.page.com",
-        'funnel_name': "Test Crypto Funnel"
+    "Lead": {
+        "firstname": "test",
+        "lastname": "test",
+        "phoneNumber": "442070000000",
+        "email": "test.20230905.11251@gmail.com",
+        "country": "GB",
+        "ip": "195.206.183.1",
+        "offer_rule_offer_id": "123456",
+        "funnel_url": "test.page.com",
+        "funnel_name": "Test Crypto Funnel"
     }
 }
 ```
