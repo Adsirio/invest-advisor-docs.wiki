@@ -74,11 +74,24 @@
       "message": "Data not loaded to model",
       "errors": {
         "firstname": [
-          "Username is required."
+          "Username is required.",
+          "Some another error"
         ],
         "email": [
           "Email address is invalid."
         ]
       }
+    }
+    ```
+* Example #3:
+    ```json
+    {
+        "status": "error",
+        "message": "ADV error",
+        "errors": {
+            "adv": "error 0",
+            "0": "error 1",
+            "1": "error 2"
+        }
     }
     ```
