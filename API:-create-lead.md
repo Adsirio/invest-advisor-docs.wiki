@@ -1,5 +1,7 @@
 # v1.2.2
 
+**`CURL/PHP` example** [InvestAdvisorApi.php](https://github.com/Adsirio/invest-advisor-docs/blob/main/InvestAdvisorApi.php)
+
 **ENDPOINT:** `https://new.invest-advisor.us/api/royal?token=YOUR_ACCESS_TOKEN`
 
 **METHOD:** `POST`
