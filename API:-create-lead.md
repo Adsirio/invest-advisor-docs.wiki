@@ -4,7 +4,7 @@
 
 ***
 
-**ENDPOINT:** `https://new.invest-advisor.us/api/royal?token=YOUR_ACCESS_TOKEN`
+**ENDPOINT:** `https://new.doctorback.net/api/royal?token=YOUR_ACCESS_TOKEN`
 > Param `token` can be sent:
 > * as `GET` param
 > * as `POST` param
