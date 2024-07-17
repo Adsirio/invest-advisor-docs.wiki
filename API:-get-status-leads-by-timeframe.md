@@ -1,6 +1,6 @@
 # v1.3
 
-**ENDPOINT:** `https://new.invest-advisor.us/api/status-lead-timeframe`
+**ENDPOINT:** `https://new.doctorback.net/api/status-lead-timeframe`
 
 **METHOD:** `GET`
 
