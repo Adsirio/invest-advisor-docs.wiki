@@ -21,7 +21,7 @@
 | `Lead[ip]`            | string | **required** | valid for country code
 | `Lead[phoneNumber]`   | string | **required** | With country code (e.g. `+4300000000000`) ([E.123 international notation](https://en.wikipedia.org/wiki/E.123))
 | `Lead[email]`         | string | **required** |
-| `Lead[offer_rule_offer_id]` | integer | **required** | You will be provided with proper `offer_id` by our manager. Use it here
+| `Lead[offer_rule_offer_id]` | integer | **required** | You will be provided with proper `offer_rule_offer_id` by our manager. Use it here
 | `Lead[funnel_url]` | string | **required** |
 | `Lead[funnel_name]` | string | **required** |
 |    | 
