@@ -48,7 +48,6 @@
         "offer_rule_offer_id": "123456",
         "funnel_url":          "test.page.com",
         "funnel_name":         "Test Crypto Funnel",
-
         "test":                1
     }
 }
